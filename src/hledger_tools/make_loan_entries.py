@@ -1,3 +1,5 @@
+from decimal import Decimal
+
 from hledger_tools.resources import Entry, Loan, Mark, Posting
 
 
@@ -7,6 +9,9 @@ def make_loan_entries(loan: Loan, cash: list[str], expense: list[str], liability
     entries: list[Entry] = list()
     for payment in payments:
         postings: list = list()
+
+        if payment.amount.amount == Decimal(0):
+            continue
 
         postings.append(
             Posting(
@@ -32,7 +37,7 @@ def make_loan_entries(loan: Loan, cash: list[str], expense: list[str], liability
 
         entries.append(
             Entry(
-                date=payment.term,
+                edate=payment.term,
                 status=Mark.UNMARKED,
                 code="",
                 description=loan.name,

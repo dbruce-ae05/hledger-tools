@@ -1,6 +1,6 @@
 [project]
 name = "hledger_tools"
-version = "0.1.0"
+version = "0.1.1"
 description = "hledger add for creating loan entries and more"
 license = "GPL-3.0-or-later"
 authors = [{ name = "David Bruce", email = "duple.python@gmail.com" }]
@@ -13,7 +13,7 @@ dependencies = [
 ]
 keywords = ['hledger', 'accounting', 'loan', 'double-entry-account']
 
-[project.links]
+[project.urls]
 homepage = "https://gitlab.com/dbruce.ae05/hledger-tools#"
 repository = "https://gitlab.com/dbruce.ae05/hledger-tools#"
 
@@ -59,6 +59,18 @@ cmd = "pipx install . --editable --force"
 script = "src.other.publish_actions:sync_with_pyproject"
 print_result = true
 
+[tool.poe.tasks.publish]
+sequence = [
+  'sync',
+  'ruffcheck',
+  'ruffformat',
+  'pytest',
+  'build',
+  'poetry_publish',
+]
+
+[tool.poe.tasks.poetry_publish]
+cmd = "poetry publish"
 
 [tool.poe.tasks.pyinstaller_gui]
 script = "src.other.publish_actions:build_executable_gui"
@@ -81,6 +93,15 @@ cmd = "ruff check"
 
 [tool.poe.tasks.ruffformat]
 cmd = "ruff format"
+
+[tool.poe.tasks.patch]
+cmd = "poetry version patch"
+
+[tool.poe.tasks.minor]
+cmd = "poetry version minor"
+
+[tool.poe.tasks.major]
+cmd = "poetry version major"
 
 [tool.poe.tasks.rename_project]
 shell = 'find . -type f | grep -v .git | grep -v .ruff_cache | grep -v .pytest_cache | grep -v __pycache__ | grep -v .DS_Store | grep -v poetry.lock | xargs sed -i "" "s/hledger_tools/${name}/g" && mv src/hledger_tools src/${name}'

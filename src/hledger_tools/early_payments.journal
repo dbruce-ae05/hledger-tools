@@ -1,0 +1,13 @@
+2026-01-01 Early Payment Check #445419493
+   assets:cash:bank_account  $-1000
+   liabilities:loan:test  $1000
+
+
+2026-01-01 Early Payment Check #445419493
+   assets:cash:bank_account  $-2000
+   liabilities:loan:test  $2000
+
+
+2026-01-01 Early Payment Check #445419493
+   assets:cash:bank_account  $-500
+   liabilities:loan:test  $500
