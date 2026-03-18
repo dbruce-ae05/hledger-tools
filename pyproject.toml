@@ -1,6 +1,6 @@
 [project]
 name = "hledger_tools"
-version = "0.1.1"
+version = "0.1.2"
 description = "hledger add for creating loan entries and more"
 license = "GPL-3.0-or-later"
 authors = [{ name = "David Bruce", email = "duple.python@gmail.com" }]
