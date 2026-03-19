@@ -1,42 +1,110 @@
-from datetime import date
+from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 
 from moneyed import Money
 
-from hledger_tools.resources import Loan, Payment, add_month
+from hledger_tools.resources import Entry, Loan, Mark, Payment, Posting
+
+INTEREST = Decimal(0.08)
+TERM = 360
+
+CASH = ["assets", "cash"]
+EXPENSE = ["expenses", "interest"]
+LIABILITY = ["liability", "loan"]
+
+
+def get_loan_truth_payments(path: Path) -> list[Payment]:
+    lines = path.read_text().split("\n")
+
+    payments: list[Payment] = list()
+    for line in lines:
+        if not line:
+            continue
+        if line[0] == "P":
+            continue
+
+        data = line.split(",")
+
+        payments.append(
+            Payment(
+                beginning_principal=Money(data[1], "USD"),
+                term=datetime.strptime(data[0], "%Y-%m-%d").date(),
+                interest=Money(data[6], "USD"),
+                principal=Money(data[5], "USD"),
+                ending_principal=Money(data[7], "USD"),
+            )
+        )
+
+    return payments
+
+
+def get_early_payments(path: Path) -> list[Entry]:
+    lines = path.read_text().split("\n")
+
+    entries: list[Entry] = list()
+    for line in lines:
+        if not line:
+            continue
+
+        if line[0] == "P":
+            continue
+
+        data = line.split(",")
+        if not data[3]:
+            continue
+
+        entries.append(
+            Entry(
+                edate=datetime.strptime(data[0], "%Y-%m-%d").date(),
+                status=Mark.UNMARKED,
+                code="",
+                description="Early Payment",
+                postings=[
+                    Posting(account=CASH, amount=Money(data[3], "USD"), comment=""),
+                    Posting(account=LIABILITY, amount=None, comment=""),
+                ],
+            )
+        )
+
+    return entries
+
+
+def get_loan(first: Payment, months: int) -> Loan:
+    return Loan(
+        name="Test Loan",
+        begin=first.term,
+        term_months=TERM,
+        annual_interest=INTEREST,
+        principal=first.beginning_principal,
+    )
 
 
 def test_loan():
-    current = date(2025, 1, 1)
-    loan = Loan(
-        name="Test Loan",
-        begin=current,
-        term_months=120,
-        annual_interest=Decimal(0.05),
-        principal=Money(100000, "USD"),
-    )
+    path = Path(__file__).parent.joinpath("loan_test_data.csv")
+    truth_payments = get_loan_truth_payments(path)
+    loan = get_loan(truth_payments[0], len(truth_payments))
 
-    loan_truth = Path("tests/loan_test_data.csv").read_text().split("\n")[1:]
+    # entries = loan.get_entries(cash=CASH, expense=EXPENSE, liability=LIABILITY)
+    # entries = [entry.to_str for entry in entries]
+    # Path(__file__).parent.joinpath("loan_test_data.journal").write_text("\n\n".join(entries))
 
-    beggining_principal = Money(100000, "USD")
+    for payment, truth in zip(loan.payment_schedule(), truth_payments):
+        assert payment == truth
 
-    for item, loan_payment in zip(loan_truth, loan.payment_schedule().values()):
-        truth_line = item.replace('"', "").split(",")
-        ending_principal = Money(truth_line[3].replace("$", ""), "USD")
-        interest = Money(truth_line[1].replace("$", ""), "USD")
-        principal = Money(truth_line[2].replace("$", ""), "USD")
 
-        truth_pmt = Payment(
-            beginning_principal=beggining_principal,
-            term=current,
-            interest=interest,
-            principal=principal,
-            ending_principal=ending_principal,
-        )
-        beggining_principal = ending_principal
-        current = add_month(current)
+def test_loan_early_payments():
+    path_early = Path(__file__).parent.joinpath("loan_test_data_early.csv")
+    truth_payments = get_loan_truth_payments(path_early)
+    early_entries = get_early_payments(path_early)
+    loan = get_loan(truth_payments[0], len(truth_payments))
+    loan.early_payments = early_entries
 
-        # print(f"truth: {truth_pmt}\ntest:  {loan_payment}\n")
-        # assert truth_pmt.beginning_principal == loan_payment.beginning_principal
-        assert truth_pmt == loan_payment
+    entries = loan.get_entries(cash=CASH, expense=EXPENSE, liability=LIABILITY)
+    entries = [entry.to_str for entry in entries]
+    entries.extend([entry.to_str for entry in early_entries])
+
+    Path(__file__).parent.joinpath("loan_test_data_early.journal").write_text("\n\n".join(entries))
+
+    for payment, truth in zip(loan.payment_schedule(), truth_payments):
+        assert payment == truth

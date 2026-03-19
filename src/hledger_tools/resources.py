@@ -92,7 +92,7 @@ class Entry:
 
     @property
     def to_str(self):
-        self.balance_postings()
+        # self.balance_postings()
         result: list[str] = list()
 
         header = f"{self.edate.strftime(format=DATE_FORMAT)}"
@@ -168,8 +168,9 @@ class Loan:
         one_plus_term = (1 + self.interest) ** (self.term_months)
         self.payment = self.principal * self.interest * one_plus_term / (one_plus_term - 1)
 
-    def payment_schedule(self) -> dict[date, Payment]:
-        payments: dict[date, Payment] = dict()
+    def payment_schedule(self) -> list[Payment]:
+        initial_principal = self.principal
+        payments: list[Payment] = list()
         current: date = self.begin
         early_payments: dict = dict()
         if self.early_payments:
@@ -177,30 +178,103 @@ class Loan:
 
         while self.principal > self.principal.currency.zero:
             interest_pmt = self.principal * self.interest
+            beginning_principal = self.principal
+
+            if early_payments:
+                if current.strftime(format="%Y-%m") in early_payments.keys():
+                    self.principal -= abs(early_payments[current.strftime(format="%Y-%m")].postings[0].amount)
+
             principal_pmt = self.payment - interest_pmt
 
             if principal_pmt > self.principal:
                 principal_pmt = self.principal
 
-            beginning_principal = self.principal
             ending_principal = self.principal - principal_pmt
 
-            if early_payments:
-                if current.strftime(format="%Y-%m") in early_payments.keys():
-                    self.principal -= abs(early_payments[current.strftime(format="%Y-%m")].entry.postings[0].amount)
-
-            payments[current] = Payment(
-                beginning_principal=beginning_principal.round(2),
-                term=current,
-                interest=interest_pmt.round(2),
-                principal=principal_pmt.round(2),
-                ending_principal=ending_principal.round(2),
+            payments.append(
+                Payment(
+                    beginning_principal=beginning_principal.round(2),
+                    term=current,
+                    interest=interest_pmt.round(2),
+                    principal=principal_pmt.round(2),
+                    ending_principal=ending_principal.round(2),
+                )
             )
 
             self.principal -= principal_pmt
             current = add_month(current)
 
+        self.principal = initial_principal
         return payments
+
+    def opening_entry(self, cash: list[str], liability: list[str]) -> Entry:
+        postings = [
+            Posting(account=cash, amount=self.principal, comment=""),
+            Posting(account=liability, amount=self.principal * -1, comment=""),
+        ]
+        return Entry(
+            edate=self.begin,
+            code="",
+            status=Mark.UNMARKED,
+            description=f"Opening Loan: {self.name}",
+            comment="Opening Loan",
+            postings=postings,
+        )
+
+    def get_entries(
+        self,
+        cash: list[str],
+        expense: list[str],
+        liability: list[str],
+    ) -> list[Entry]:
+        entries: list[Entry] = list()
+
+        entries.append(self.opening_entry(cash=cash, liability=liability))
+
+        payments = self.payment_schedule()
+        for payment in payments:
+            postings: list = list()
+
+            if payment.amount.amount == Decimal(0):
+                continue
+
+            postings.append(
+                Posting(
+                    account=cash,
+                    amount=payment.amount * -1,
+                    comment="",
+                )
+            )
+            postings.append(
+                Posting(
+                    account=expense,
+                    amount=payment.interest,
+                    comment="",
+                )
+            )
+            postings.append(
+                Posting(
+                    account=liability,
+                    amount=payment.principal,
+                    comment="",
+                )
+            )
+
+            entries.append(
+                Entry(
+                    edate=payment.term,
+                    status=Mark.UNMARKED,
+                    code="",
+                    description=self.name,
+                    comment="",
+                    postings=postings,
+                )
+            )
+
+        # if self.early_payments:
+        # entries.extend(self.early_payments)
+
+        return sorted(entries, key=lambda entry: entry.edate)
 
 
 def parse_header_line(line: str) -> Entry:

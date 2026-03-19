@@ -5,8 +5,7 @@ from pathlib import Path
 import click
 from moneyed import Currency, Money, list_all_currencies
 
-from hledger_tools.make_loan_entries import make_loan_entries
-from hledger_tools.resources import Entry, Loan, Mark, Posting
+from hledger_tools.resources import Loan, parse_journal
 
 
 @click.group
@@ -26,12 +25,19 @@ def list_currencies():
 
 @cli.command
 @click.argument("output")
-def loan_journal_entries(output: str):
+@click.option(
+    "--early_payments_journal",
+    "-e",
+    type=click.Path(),
+    default=None,
+    help="Path to Early Payments Journal",
+)
+def loan_journal_entries(output: str, early_payments_journal: Path | None = None):
     # need to get a bunch of information from the user
     loan_name = click.prompt(text="Loan Description", type=click.STRING)
     loan_begin_args = click.prompt(text="Beginning Date (YYYY-MM-DD)", type=click.STRING).split("-")
     loan_begin = date(int(loan_begin_args[0]), int(loan_begin_args[1]), int(loan_begin_args[2]))
-    term_months = int(click.prompt(text="Loan Term in Years (1.5 is acceptable)", type=click.FLOAT) * 12) + 1
+    term_months = Decimal(click.prompt(text="Loan Term in Years (1.5 is acceptable)", type=click.FLOAT) * 12)
     annual_interest = round(Decimal(click.prompt(text="Annual Interest Rate (ex: 0.02)", type=click.FLOAT)), 3)
     currency = click.prompt(text="Currency Code", type=click.STRING)
     principal = Money(click.prompt(text="Loan Amount", type=click.FLOAT), currency)
@@ -48,22 +54,10 @@ def loan_journal_entries(output: str):
         principal=principal,
     )
 
-    postings = [
-        Posting(account=cash, amount=loan.principal, comment=""),
-        Posting(account=liability, amount=loan.principal * -1, comment=""),
-    ]
-    initial_entry = Entry(
-        edate=loan_begin,
-        code="",
-        status=Mark.UNMARKED,
-        description=f"Opening Loan: {loan.principal}",
-        comment="Opening Loan",
-        postings=postings,
-    )
+    if early_payments_journal:
+        loan.early_payments = parse_journal(Path(early_payments_journal))
 
-    entries = [initial_entry]
-    entries.extend(make_loan_entries(loan=loan, cash=cash, expense=expense, liability=liability))
-    results = [entry.to_str for entry in entries]
+    entries = [entry for entry in loan.get_entries(cash=cash, expense=expense, liability=liability)]
 
     click.echo()
 
@@ -79,4 +73,6 @@ def loan_journal_entries(output: str):
         click.echo()
 
     path = Path(output)
+
+    results = [entry.to_str for entry in entries]
     path.write_text("\n\n".join(results))

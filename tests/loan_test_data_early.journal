@@ -1,0 +1,76 @@
+2025-01-01 Opening Loan: Test Loan ; Opening Loan
+  assets:cash  $150000.00
+  liability:loan  $-150000.00
+
+2025-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $1000.00
+  liability:loan  $100.65
+
+2025-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $999.33
+  liability:loan  $101.32
+
+2025-03-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:interest  $998.65
+  liability:loan  $101.99
+
+2025-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $331.31
+  liability:loan  $769.34
+
+2025-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $326.18
+  liability:loan  $774.47
+
+2025-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:interest  $321.01
+  liability:loan  $779.63
+
+2025-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $49.15
+  liability:loan  $1051.50
+
+2025-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $42.14
+  liability:loan  $1058.51
+
+2025-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:interest  $35.08
+  liability:loan  $1065.56
+
+2025-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $27.98
+  liability:loan  $1072.67
+
+2025-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $20.83
+  liability:loan  $1079.82
+
+2025-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:interest  $13.63
+  liability:loan  $1087.02
+
+2026-01-01 Test Loan
+  assets:cash  $-963.92
+  expenses:interest  $6.38
+  liability:loan  $957.54
+
+2025-03-01 Early Payment
+  assets:cash  $-100000.00
+  liability:loan
+
+2025-06-01 Early Payment
+  assets:cash  $-40000.00
+  liability:loan

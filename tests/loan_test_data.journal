@@ -1,0 +1,1803 @@
+2025-01-01 Opening Loan: Test Loan ; Opening Loan
+  assets:cash  $150000.00
+  liability:loan  $-150000.00
+
+2025-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $1000.00
+  liability:loan  $100.65
+
+2025-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $999.33
+  liability:loan  $101.32
+
+2025-03-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $998.65
+  liability:loan  $101.99
+
+2025-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $997.97
+  liability:loan  $102.67
+
+2025-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $997.29
+  liability:loan  $103.36
+
+2025-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $996.60
+  liability:loan  $104.05
+
+2025-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $995.91
+  liability:loan  $104.74
+
+2025-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $995.21
+  liability:loan  $105.44
+
+2025-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $994.51
+  liability:loan  $106.14
+
+2025-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $993.80
+  liability:loan  $106.85
+
+2025-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $993.09
+  liability:loan  $107.56
+
+2025-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $992.37
+  liability:loan  $108.28
+
+2026-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $991.65
+  liability:loan  $109.00
+
+2026-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $990.92
+  liability:loan  $109.73
+
+2026-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $990.19
+  liability:loan  $110.46
+
+2026-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $989.45
+  liability:loan  $111.20
+
+2026-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $988.71
+  liability:loan  $111.94
+
+2026-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $987.96
+  liability:loan  $112.68
+
+2026-07-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $987.21
+  liability:loan  $113.43
+
+2026-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $986.46
+  liability:loan  $114.19
+
+2026-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $985.70
+  liability:loan  $114.95
+
+2026-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $984.93
+  liability:loan  $115.72
+
+2026-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $984.16
+  liability:loan  $116.49
+
+2026-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $983.38
+  liability:loan  $117.27
+
+2027-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $982.60
+  liability:loan  $118.05
+
+2027-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $981.81
+  liability:loan  $118.83
+
+2027-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $981.02
+  liability:loan  $119.63
+
+2027-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $980.22
+  liability:loan  $120.42
+
+2027-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $979.42
+  liability:loan  $121.23
+
+2027-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $978.61
+  liability:loan  $122.04
+
+2027-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $977.80
+  liability:loan  $122.85
+
+2027-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $976.98
+  liability:loan  $123.67
+
+2027-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $976.15
+  liability:loan  $124.49
+
+2027-10-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $975.32
+  liability:loan  $125.32
+
+2027-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $974.49
+  liability:loan  $126.16
+
+2027-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $973.65
+  liability:loan  $127.00
+
+2028-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $972.80
+  liability:loan  $127.85
+
+2028-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $971.95
+  liability:loan  $128.70
+
+2028-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $971.09
+  liability:loan  $129.56
+
+2028-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $970.23
+  liability:loan  $130.42
+
+2028-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $969.36
+  liability:loan  $131.29
+
+2028-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $968.48
+  liability:loan  $132.16
+
+2028-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $967.60
+  liability:loan  $133.05
+
+2028-08-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $966.71
+  liability:loan  $133.93
+
+2028-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $965.82
+  liability:loan  $134.83
+
+2028-10-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $964.92
+  liability:loan  $135.72
+
+2028-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $964.02
+  liability:loan  $136.63
+
+2028-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $963.11
+  liability:loan  $137.54
+
+2029-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $962.19
+  liability:loan  $138.46
+
+2029-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $961.27
+  liability:loan  $139.38
+
+2029-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $960.34
+  liability:loan  $140.31
+
+2029-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $959.40
+  liability:loan  $141.24
+
+2029-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $958.46
+  liability:loan  $142.19
+
+2029-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $957.51
+  liability:loan  $143.13
+
+2029-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $956.56
+  liability:loan  $144.09
+
+2029-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $955.60
+  liability:loan  $145.05
+
+2029-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $954.63
+  liability:loan  $146.02
+
+2029-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $953.66
+  liability:loan  $146.99
+
+2029-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $952.68
+  liability:loan  $147.97
+
+2029-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $951.69
+  liability:loan  $148.96
+
+2030-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $950.70
+  liability:loan  $149.95
+
+2030-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $949.70
+  liability:loan  $150.95
+
+2030-03-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $948.69
+  liability:loan  $151.95
+
+2030-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $947.68
+  liability:loan  $152.97
+
+2030-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $946.66
+  liability:loan  $153.99
+
+2030-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $945.63
+  liability:loan  $155.01
+
+2030-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $944.60
+  liability:loan  $156.05
+
+2030-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $943.56
+  liability:loan  $157.09
+
+2030-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $942.51
+  liability:loan  $158.13
+
+2030-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $941.46
+  liability:loan  $159.19
+
+2030-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $940.40
+  liability:loan  $160.25
+
+2030-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $939.33
+  liability:loan  $161.32
+
+2031-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $938.25
+  liability:loan  $162.39
+
+2031-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $937.17
+  liability:loan  $163.48
+
+2031-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $936.08
+  liability:loan  $164.57
+
+2031-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $934.98
+  liability:loan  $165.66
+
+2031-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $933.88
+  liability:loan  $166.77
+
+2031-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $932.77
+  liability:loan  $167.88
+
+2031-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $931.65
+  liability:loan  $169.00
+
+2031-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $930.52
+  liability:loan  $170.13
+
+2031-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $929.39
+  liability:loan  $171.26
+
+2031-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $928.25
+  liability:loan  $172.40
+
+2031-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $927.10
+  liability:loan  $173.55
+
+2031-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $925.94
+  liability:loan  $174.71
+
+2032-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $924.77
+  liability:loan  $175.87
+
+2032-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $923.60
+  liability:loan  $177.05
+
+2032-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $922.42
+  liability:loan  $178.23
+
+2032-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $921.23
+  liability:loan  $179.41
+
+2032-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $920.04
+  liability:loan  $180.61
+
+2032-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $918.83
+  liability:loan  $181.81
+
+2032-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $917.62
+  liability:loan  $183.03
+
+2032-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $916.40
+  liability:loan  $184.25
+
+2032-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $915.17
+  liability:loan  $185.47
+
+2032-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $913.94
+  liability:loan  $186.71
+
+2032-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $912.69
+  liability:loan  $187.96
+
+2032-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $911.44
+  liability:loan  $189.21
+
+2033-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $910.18
+  liability:loan  $190.47
+
+2033-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $908.91
+  liability:loan  $191.74
+
+2033-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $907.63
+  liability:loan  $193.02
+
+2033-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $906.34
+  liability:loan  $194.30
+
+2033-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $905.05
+  liability:loan  $195.60
+
+2033-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $903.74
+  liability:loan  $196.90
+
+2033-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $902.43
+  liability:loan  $198.22
+
+2033-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $901.11
+  liability:loan  $199.54
+
+2033-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $899.78
+  liability:loan  $200.87
+
+2033-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $898.44
+  liability:loan  $202.21
+
+2033-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $897.09
+  liability:loan  $203.56
+
+2033-12-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $895.73
+  liability:loan  $204.91
+
+2034-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $894.37
+  liability:loan  $206.28
+
+2034-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $892.99
+  liability:loan  $207.65
+
+2034-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $891.61
+  liability:loan  $209.04
+
+2034-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $890.21
+  liability:loan  $210.43
+
+2034-05-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $888.81
+  liability:loan  $211.83
+
+2034-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $887.40
+  liability:loan  $213.25
+
+2034-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $885.98
+  liability:loan  $214.67
+
+2034-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $884.55
+  liability:loan  $216.10
+
+2034-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $883.11
+  liability:loan  $217.54
+
+2034-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $881.66
+  liability:loan  $218.99
+
+2034-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $880.20
+  liability:loan  $220.45
+
+2034-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $878.73
+  liability:loan  $221.92
+
+2035-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $877.25
+  liability:loan  $223.40
+
+2035-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $875.76
+  liability:loan  $224.89
+
+2035-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $874.26
+  liability:loan  $226.39
+
+2035-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $872.75
+  liability:loan  $227.90
+
+2035-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $871.23
+  liability:loan  $229.42
+
+2035-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $869.70
+  liability:loan  $230.95
+
+2035-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $868.16
+  liability:loan  $232.49
+
+2035-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $866.61
+  liability:loan  $234.04
+
+2035-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $865.05
+  liability:loan  $235.60
+
+2035-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $863.48
+  liability:loan  $237.17
+
+2035-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $861.90
+  liability:loan  $238.75
+
+2035-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $860.31
+  liability:loan  $240.34
+
+2036-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $858.70
+  liability:loan  $241.94
+
+2036-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $857.09
+  liability:loan  $243.55
+
+2036-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $855.47
+  liability:loan  $245.18
+
+2036-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $853.83
+  liability:loan  $246.81
+
+2036-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $852.19
+  liability:loan  $248.46
+
+2036-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $850.53
+  liability:loan  $250.11
+
+2036-07-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $848.86
+  liability:loan  $251.78
+
+2036-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $847.19
+  liability:loan  $253.46
+
+2036-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $845.50
+  liability:loan  $255.15
+
+2036-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $843.80
+  liability:loan  $256.85
+
+2036-11-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $842.08
+  liability:loan  $258.56
+
+2036-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $840.36
+  liability:loan  $260.29
+
+2037-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $838.62
+  liability:loan  $262.02
+
+2037-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $836.88
+  liability:loan  $263.77
+
+2037-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $835.12
+  liability:loan  $265.53
+
+2037-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $833.35
+  liability:loan  $267.30
+
+2037-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $831.57
+  liability:loan  $269.08
+
+2037-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $829.77
+  liability:loan  $270.87
+
+2037-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $827.97
+  liability:loan  $272.68
+
+2037-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $826.15
+  liability:loan  $274.50
+
+2037-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $824.32
+  liability:loan  $276.33
+
+2037-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $822.48
+  liability:loan  $278.17
+
+2037-11-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $820.62
+  liability:loan  $280.02
+
+2037-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $818.76
+  liability:loan  $281.89
+
+2038-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $816.88
+  liability:loan  $283.77
+
+2038-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $814.98
+  liability:loan  $285.66
+
+2038-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $813.08
+  liability:loan  $287.57
+
+2038-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $811.16
+  liability:loan  $289.48
+
+2038-05-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $809.23
+  liability:loan  $291.41
+
+2038-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $807.29
+  liability:loan  $293.36
+
+2038-07-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $805.33
+  liability:loan  $295.31
+
+2038-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $803.37
+  liability:loan  $297.28
+
+2038-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $801.38
+  liability:loan  $299.26
+
+2038-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $799.39
+  liability:loan  $301.26
+
+2038-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $797.38
+  liability:loan  $303.27
+
+2038-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $795.36
+  liability:loan  $305.29
+
+2039-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $793.32
+  liability:loan  $307.32
+
+2039-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $791.27
+  liability:loan  $309.37
+
+2039-03-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $789.21
+  liability:loan  $311.43
+
+2039-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $787.14
+  liability:loan  $313.51
+
+2039-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $785.05
+  liability:loan  $315.60
+
+2039-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $782.94
+  liability:loan  $317.71
+
+2039-07-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $780.82
+  liability:loan  $319.82
+
+2039-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $778.69
+  liability:loan  $321.96
+
+2039-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $776.55
+  liability:loan  $324.10
+
+2039-10-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $774.38
+  liability:loan  $326.26
+
+2039-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $772.21
+  liability:loan  $328.44
+
+2039-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $770.02
+  liability:loan  $330.63
+
+2040-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $767.82
+  liability:loan  $332.83
+
+2040-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $765.60
+  liability:loan  $335.05
+
+2040-03-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $763.36
+  liability:loan  $337.28
+
+2040-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $761.11
+  liability:loan  $339.53
+
+2040-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $758.85
+  liability:loan  $341.80
+
+2040-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $756.57
+  liability:loan  $344.07
+
+2040-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $754.28
+  liability:loan  $346.37
+
+2040-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $751.97
+  liability:loan  $348.68
+
+2040-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $749.64
+  liability:loan  $351.00
+
+2040-10-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $747.30
+  liability:loan  $353.34
+
+2040-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $744.95
+  liability:loan  $355.70
+
+2040-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $742.58
+  liability:loan  $358.07
+
+2041-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $740.19
+  liability:loan  $360.46
+
+2041-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $737.79
+  liability:loan  $362.86
+
+2041-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $735.37
+  liability:loan  $365.28
+
+2041-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $732.93
+  liability:loan  $367.71
+
+2041-05-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $730.48
+  liability:loan  $370.16
+
+2041-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $728.01
+  liability:loan  $372.63
+
+2041-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $725.53
+  liability:loan  $375.12
+
+2041-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $723.03
+  liability:loan  $377.62
+
+2041-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $720.51
+  liability:loan  $380.14
+
+2041-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $717.98
+  liability:loan  $382.67
+
+2041-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $715.43
+  liability:loan  $385.22
+
+2041-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $712.86
+  liability:loan  $387.79
+
+2042-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $710.27
+  liability:loan  $390.37
+
+2042-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $707.67
+  liability:loan  $392.98
+
+2042-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $705.05
+  liability:loan  $395.60
+
+2042-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $702.41
+  liability:loan  $398.23
+
+2042-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $699.76
+  liability:loan  $400.89
+
+2042-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $697.09
+  liability:loan  $403.56
+
+2042-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $694.40
+  liability:loan  $406.25
+
+2042-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $691.69
+  liability:loan  $408.96
+
+2042-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $688.96
+  liability:loan  $411.69
+
+2042-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $686.22
+  liability:loan  $414.43
+
+2042-11-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $683.45
+  liability:loan  $417.19
+
+2042-12-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $680.67
+  liability:loan  $419.97
+
+2043-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $677.87
+  liability:loan  $422.77
+
+2043-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $675.05
+  liability:loan  $425.59
+
+2043-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $672.22
+  liability:loan  $428.43
+
+2043-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $669.36
+  liability:loan  $431.29
+
+2043-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $666.49
+  liability:loan  $434.16
+
+2043-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $663.59
+  liability:loan  $437.06
+
+2043-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $660.68
+  liability:loan  $439.97
+
+2043-08-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $657.74
+  liability:loan  $442.90
+
+2043-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $654.79
+  liability:loan  $445.86
+
+2043-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $651.82
+  liability:loan  $448.83
+
+2043-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $648.83
+  liability:loan  $451.82
+
+2043-12-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $645.81
+  liability:loan  $454.83
+
+2044-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $642.78
+  liability:loan  $457.86
+
+2044-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $639.73
+  liability:loan  $460.92
+
+2044-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $636.66
+  liability:loan  $463.99
+
+2044-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $633.56
+  liability:loan  $467.08
+
+2044-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $630.45
+  liability:loan  $470.20
+
+2044-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $627.32
+  liability:loan  $473.33
+
+2044-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $624.16
+  liability:loan  $476.49
+
+2044-08-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $620.98
+  liability:loan  $479.66
+
+2044-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $617.79
+  liability:loan  $482.86
+
+2044-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $614.57
+  liability:loan  $486.08
+
+2044-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $611.33
+  liability:loan  $489.32
+
+2044-12-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $608.06
+  liability:loan  $492.58
+
+2045-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $604.78
+  liability:loan  $495.87
+
+2045-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $601.47
+  liability:loan  $499.17
+
+2045-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $598.15
+  liability:loan  $502.50
+
+2045-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $594.80
+  liability:loan  $505.85
+
+2045-05-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $591.42
+  liability:loan  $509.22
+
+2045-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $588.03
+  liability:loan  $512.62
+
+2045-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $584.61
+  liability:loan  $516.04
+
+2045-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $581.17
+  liability:loan  $519.48
+
+2045-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $577.71
+  liability:loan  $522.94
+
+2045-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $574.22
+  liability:loan  $526.43
+
+2045-11-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $570.71
+  liability:loan  $529.93
+
+2045-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $567.18
+  liability:loan  $533.47
+
+2046-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $563.62
+  liability:loan  $537.02
+
+2046-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $560.04
+  liability:loan  $540.60
+
+2046-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $556.44
+  liability:loan  $544.21
+
+2046-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $552.81
+  liability:loan  $547.84
+
+2046-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $549.16
+  liability:loan  $551.49
+
+2046-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $545.48
+  liability:loan  $555.17
+
+2046-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $541.78
+  liability:loan  $558.87
+
+2046-08-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $538.05
+  liability:loan  $562.59
+
+2046-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $534.30
+  liability:loan  $566.34
+
+2046-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $530.53
+  liability:loan  $570.12
+
+2046-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $526.73
+  liability:loan  $573.92
+
+2046-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $522.90
+  liability:loan  $577.75
+
+2047-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $519.05
+  liability:loan  $581.60
+
+2047-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $515.17
+  liability:loan  $585.47
+
+2047-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $511.27
+  liability:loan  $589.38
+
+2047-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $507.34
+  liability:loan  $593.31
+
+2047-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $503.39
+  liability:loan  $597.26
+
+2047-06-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $499.40
+  liability:loan  $601.24
+
+2047-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $495.40
+  liability:loan  $605.25
+
+2047-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $491.36
+  liability:loan  $609.29
+
+2047-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $487.30
+  liability:loan  $613.35
+
+2047-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $483.21
+  liability:loan  $617.44
+
+2047-11-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $479.09
+  liability:loan  $621.55
+
+2047-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $474.95
+  liability:loan  $625.70
+
+2048-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $470.78
+  liability:loan  $629.87
+
+2048-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $466.58
+  liability:loan  $634.07
+
+2048-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $462.35
+  liability:loan  $638.30
+
+2048-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $458.10
+  liability:loan  $642.55
+
+2048-05-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $453.81
+  liability:loan  $646.83
+
+2048-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $449.50
+  liability:loan  $651.15
+
+2048-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $445.16
+  liability:loan  $655.49
+
+2048-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $440.79
+  liability:loan  $659.86
+
+2048-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $436.39
+  liability:loan  $664.26
+
+2048-10-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $431.96
+  liability:loan  $668.68
+
+2048-11-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $427.50
+  liability:loan  $673.14
+
+2048-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $423.02
+  liability:loan  $677.63
+
+2049-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $418.50
+  liability:loan  $682.15
+
+2049-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $413.95
+  liability:loan  $686.70
+
+2049-03-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $409.37
+  liability:loan  $691.27
+
+2049-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $404.77
+  liability:loan  $695.88
+
+2049-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $400.13
+  liability:loan  $700.52
+
+2049-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $395.46
+  liability:loan  $705.19
+
+2049-07-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $390.75
+  liability:loan  $709.89
+
+2049-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $386.02
+  liability:loan  $714.63
+
+2049-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $381.26
+  liability:loan  $719.39
+
+2049-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $376.46
+  liability:loan  $724.19
+
+2049-11-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $371.63
+  liability:loan  $729.01
+
+2049-12-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $366.77
+  liability:loan  $733.87
+
+2050-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $361.88
+  liability:loan  $738.77
+
+2050-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $356.96
+  liability:loan  $743.69
+
+2050-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $352.00
+  liability:loan  $748.65
+
+2050-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $347.01
+  liability:loan  $753.64
+
+2050-05-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $341.98
+  liability:loan  $758.66
+
+2050-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $336.93
+  liability:loan  $763.72
+
+2050-07-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $331.83
+  liability:loan  $768.81
+
+2050-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $326.71
+  liability:loan  $773.94
+
+2050-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $321.55
+  liability:loan  $779.10
+
+2050-10-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $316.35
+  liability:loan  $784.29
+
+2050-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $311.13
+  liability:loan  $789.52
+
+2050-12-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $305.86
+  liability:loan  $794.78
+
+2051-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $300.56
+  liability:loan  $800.08
+
+2051-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $295.23
+  liability:loan  $805.42
+
+2051-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $289.86
+  liability:loan  $810.79
+
+2051-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $284.46
+  liability:loan  $816.19
+
+2051-05-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $279.01
+  liability:loan  $821.63
+
+2051-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $273.54
+  liability:loan  $827.11
+
+2051-07-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $268.02
+  liability:loan  $832.62
+
+2051-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $262.47
+  liability:loan  $838.18
+
+2051-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $256.88
+  liability:loan  $843.76
+
+2051-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $251.26
+  liability:loan  $849.39
+
+2051-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $245.60
+  liability:loan  $855.05
+
+2051-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $239.90
+  liability:loan  $860.75
+
+2052-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $234.16
+  liability:loan  $866.49
+
+2052-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $228.38
+  liability:loan  $872.27
+
+2052-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $222.57
+  liability:loan  $878.08
+
+2052-04-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $216.71
+  liability:loan  $883.93
+
+2052-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $210.82
+  liability:loan  $889.83
+
+2052-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $204.89
+  liability:loan  $895.76
+
+2052-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $198.92
+  liability:loan  $901.73
+
+2052-08-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $192.90
+  liability:loan  $907.74
+
+2052-09-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $186.85
+  liability:loan  $913.79
+
+2052-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $180.76
+  liability:loan  $919.89
+
+2052-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $174.63
+  liability:loan  $926.02
+
+2052-12-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $168.45
+  liability:loan  $932.19
+
+2053-01-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $162.24
+  liability:loan  $938.41
+
+2053-02-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $155.98
+  liability:loan  $944.66
+
+2053-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $149.69
+  liability:loan  $950.96
+
+2053-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $143.35
+  liability:loan  $957.30
+
+2053-05-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $136.96
+  liability:loan  $963.68
+
+2053-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $130.54
+  liability:loan  $970.11
+
+2053-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $124.07
+  liability:loan  $976.58
+
+2053-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $117.56
+  liability:loan  $983.09
+
+2053-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $111.01
+  liability:loan  $989.64
+
+2053-10-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $104.41
+  liability:loan  $996.24
+
+2053-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $97.77
+  liability:loan  $1002.88
+
+2053-12-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $91.08
+  liability:loan  $1009.56
+
+2054-01-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $84.35
+  liability:loan  $1016.29
+
+2054-02-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $77.58
+  liability:loan  $1023.07
+
+2054-03-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $70.76
+  liability:loan  $1029.89
+
+2054-04-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $63.89
+  liability:loan  $1036.76
+
+2054-05-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $56.98
+  liability:loan  $1043.67
+
+2054-06-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $50.02
+  liability:loan  $1050.63
+
+2054-07-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $43.02
+  liability:loan  $1057.63
+
+2054-08-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $35.97
+  liability:loan  $1064.68
+
+2054-09-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $28.87
+  liability:loan  $1071.78
+
+2054-10-01 Test Loan
+  assets:cash  $-1100.64
+  expenses:loan  $21.72
+  liability:loan  $1078.92
+
+2054-11-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $14.53
+  liability:loan  $1086.12
+
+2054-12-01 Test Loan
+  assets:cash  $-1100.65
+  expenses:loan  $7.29
+  liability:loan  $1093.36

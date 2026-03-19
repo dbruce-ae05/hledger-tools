@@ -7,10 +7,7 @@ from PyInstaller.__main__ import run as pyin_run
 
 from src.hledger_tools.__app_name__ import APP_NAME
 from src.hledger_tools.__version__ import __version__
-from src.hledger_tools.config import settings_generator
 from src.hledger_tools.info import APP_NAME_PATH, LOGGING_CONFIGURATION_PATH, LOGS_PATH, PYPROJECT, VERSION_PATH
-
-settings = settings_generator()
 
 
 def sync_version():
